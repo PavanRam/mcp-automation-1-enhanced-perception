@@ -1,0 +1,15 @@
+{
+  "powerpoint_background_color": "#2e0e80",
+  "powerpoint_font_family": "Arial",
+  "powerpoint_font_size": 24,
+  "powerpoint_template": "blank",
+  "email_signature": "Best regards,\nCognitive Assistant\n\nPowered by AI • Intelligent Automation",
+  "email_template": "professional",
+  "default_email_subject_prefix": "[Cognitive Assistant]",
+  "math_precision": 8,
+  "math_show_steps": true,
+  "math_graphing_enabled": true,
+  "preferred_output_format": "detailed",
+  "timezone": "UTC",
+  "language": "en"
+}
